@@ -44,9 +44,8 @@ nav a{
 #minhas-habilidades h2{
   font-size: 3rem;
   font-weight: bold;
-  background: linear-gradient(
-    90deg,
-    rgb(255, 190, 190),
+  background: radial-gradient(circle,
+    rgb(255, 168, 168),
     rgb(194, 71, 71)
   );
   -webkit-background-clip: text;
@@ -69,8 +68,7 @@ nav a{
   animation: deslizar 25s linear infinite;
   font-size: 2rem;
   font-weight: bold;
-  background: linear-gradient(
-    90deg,
+  background: radial-gradient(circle,
     rgb(255, 255, 255),
     rgb(255, 0, 0)
   );
